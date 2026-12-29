@@ -24,6 +24,7 @@ proxies:
     ipv6: 2606:4700:110:8a68:4f2d:3f7:ac00:6b38
     private-key: 6A4l+XxhrOSftn79bTJZJ6GqTXJeA7O13cN5O0UghUg=
     public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    reserved: [11, 227, 208]
     udp: true
     mtu: 1280
     remote-dns-resolve: true
@@ -37,6 +38,7 @@ proxies:
     ipv6: 2606:4700:110:8a68:4f2d:3f7:ac00:6b38
     private-key: 6A4l+XxhrOSftn79bTJZJ6GqTXJeA7O13cN5O0UghUg=
     public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    reserved: [11, 227, 208]
     udp: true
     mtu: 1280
     remote-dns-resolve: true
@@ -50,6 +52,7 @@ proxies:
     ipv6: 2606:4700:110:8a68:4f2d:3f7:ac00:6b38
     private-key: 6A4l+XxhrOSftn79bTJZJ6GqTXJeA7O13cN5O0UghUg=
     public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    reserved: [11, 227, 208]
     udp: true
     mtu: 1280
     remote-dns-resolve: true
